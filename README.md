@@ -16,3 +16,11 @@ Arduino C++
 ## Project Author
 Nithya
 https://wokwi.com/projects/482948881390401537
+## Circuit Diagram
+
+![Arduino LED Blinking Circuit](circuit.png)
+
+## Components Used
+- Arduino Uno
+- LED
+- 220 Ohm Resistor
