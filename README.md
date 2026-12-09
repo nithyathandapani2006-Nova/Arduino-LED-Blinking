@@ -1,2 +1,17 @@
-# Arduino-LED-Blinking
-my first Embedded Systems project using Arduino Uno
+# Arduino LED Blinking Project
+
+## Project Description
+My first Embedded Systems project using Arduino Uno.
+
+## Components Required
+- Arduino Uno
+- Built-in LED (Pin 13)
+
+## Working Principle
+The LED turns ON for 1 second and OFF for 1 second continuously.
+
+## Programming Language
+Arduino C++
+
+## Project Author
+Nithya
